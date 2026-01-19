@@ -1,0 +1,37 @@
+ROOT
+└── App
+    └── Layout
+        └── Layout
+            ├── LayoutHeader
+            │   └── LayoutHeader
+            │       └── LayoutHeaderSearch
+            ├── LayoutLeftMenu
+            │   └── Layout
+            │       └── Layout
+            │           └── DiscoveryView
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── SongList
+            │               │   ├── LoadImg
+            │               │   ├── LoadImg
+            │               │   ├── LoadImg
+            │               │   └── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               ├── LoadImg
+            │               └── LoadImg
+            └── FooterPlayer
+                ├── SliderBar
+                ├── HeartIcon
+                ├── HeartIcon
+                └── SliderBar

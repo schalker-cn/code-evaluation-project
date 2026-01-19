@@ -1,0 +1,9 @@
+ROOT
+└── App
+    ├── Header
+    ├── AnnouncementBar
+    ├── HeroImage
+    ├── Sidebar
+    ├── CompanyDetails
+    ├── EmployeesInvite
+    └── Footer

@@ -1,0 +1,12 @@
+ROOT
+└── App
+    ├── Sidebar
+    ├── ToggleHandle
+    ├── HeroBanner
+    ├── PlaylistRow
+    │   ├── PlaylistCard
+    │   ├── PlaylistCard
+    │   ├── PlaylistCard
+    │   └── PlaylistCard
+    ├── SongsList
+    └── PlayerBar

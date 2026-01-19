@@ -1,0 +1,5 @@
+
+<template>
+  <SideLogo />
+  <SideMenu />
+</template>

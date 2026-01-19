@@ -1,0 +1,8 @@
+ROOT
+└── App
+    ├── Header
+    ├── Sidebar
+    ├── MainContent
+    │   ├── CompanyDetails
+    │   └── EmployeeInvitation
+    └── Footer
